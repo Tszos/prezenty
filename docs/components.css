@@ -31,7 +31,7 @@
   outline: 2px solid var(--mark); outline-offset: 2px;
 }
 
-/* ---------- header: notebook by day, soft grey light and stars by night ---------- */
+/* ---------- header: notebook by day, soft plum light and stars by night ---------- */
 .d-header {
   position: relative; display: grid; gap: var(--space-3);
   padding: 26px var(--space-5) 14px;
@@ -101,11 +101,11 @@
 .d-item__qty { margin-left: auto; font-size: var(--fs-small); color: var(--ink-muted); white-space: nowrap; }
 .d-check {
   appearance: none; -webkit-appearance: none; margin: 0; flex: none; cursor: pointer;
-  width: 22px; height: 22px; border-radius: var(--radius-sm); border: 1.5px solid var(--mark);
+  width: 22px; height: 22px; border-radius: var(--radius-sm); border: 1.5px solid var(--box);
   display: grid; place-items: center; background: transparent;
 }
 .d-check::after { content: ""; width: 5px; height: 10px; margin-top: -2px; border: solid var(--mark-ink); border-width: 0 2px 2px 0; transform: rotate(45deg); opacity: 0; }
-.d-check:checked { background: var(--mark); }
+.d-check:checked { background: var(--mark); border-color: var(--mark); }
 .d-check:checked::after { opacity: 1; }
 .d-icon { width: 34px; height: 34px; flex: none; border-radius: var(--radius-md); background: var(--accent-soft); color: var(--mark); display: grid; place-items: center; }
 .d-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
